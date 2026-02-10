@@ -71,6 +71,8 @@ medidash-autonomous-vehicle/
 ![Internal Wiring](assets/esp32_setup.jpg)
 *Internal ESP32 and Sensor Wiring*
 
+![Internal Wiring](assets/motor_driver.jpg)
+*Motor Driver to Manage Speed and Direction*
 ---
 
 ## 👤 Author & Contact
