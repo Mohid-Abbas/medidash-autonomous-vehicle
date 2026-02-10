@@ -68,7 +68,7 @@ medidash-autonomous-vehicle/
 ![Front View](assets/front_led.jpg)
 *Front view showing LED status indicators*
 
-![Internal Wiring](assets/esp32_setup.jpg)
+![Micro-Controller](assets/esp32_setup.jpg)
 *Internal ESP32 and Sensor Wiring*
 
 ![Internal Wiring](assets/motor_driver.jpg)
